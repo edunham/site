@@ -1,0 +1,28 @@
+base_url = "https://edunham.net"
+title = "edunham"
+description = "Wherein I record things I wish I'd known earlier"
+compile_sass = true
+build_search_index = false
+generate_feeds = true
+feed_filenames = ["atom.xml", "corpus.xml"]
+author = "E. Dunham"
+
+[slugify]
+paths = "safe"
+
+[link_checker]
+internal_level = "warn"
+
+[markdown]
+highlight_code = true
+highlight_theme = "base16-ocean-dark"
+
+[extra]
+author = "E. Dunham"
+tagline = "Sysadmin/DevOps & Developer Advocate"
+copyright_years = "2015-present"
+license_url = "http://creativecommons.org/licenses/by-nc/4.0/"
+
+[[taxonomies]]
+name = "tags"
+feed = true
